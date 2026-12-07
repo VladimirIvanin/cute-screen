@@ -41,10 +41,10 @@
     "@fontsource/russo-one": "5.3.0",
     "@fontsource/unbounded": "5.3.0",
     "@fontsource/underdog": "5.3.0",
-    "@tabler/icons-vue": "3.49.0",
-    "katex": "0.16.22",
-    "naive-ui": "2.44.1",
+    "@tabler/icons-vue": "3.55.0",
+    "katex": "0.19.1",
+    "naive-ui": "2.45.3",
     "pinia": "3.0.4",
-    "vue": "3.5.42"
+    "vue": "3.5.47"
   }
 }
