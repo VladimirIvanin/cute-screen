@@ -6,7 +6,7 @@
   "type": "module",
   "dependencies": {
     "@cute-screen/editor-vue": "workspace:*",
-    "@tauri-apps/api": "2.11.1",
-    "vue": "3.5.42"
+    "@tauri-apps/api": "2.13.0",
+    "vue": "3.5.47"
   }
 }
